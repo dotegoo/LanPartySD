@@ -61,7 +61,7 @@ function run_test {
 	# Okay, so this test will get $points if passed.
 	./$EXEC_NAME $2 $3 $4  2>&1 | cat
 	
-	diff -Z -q $4 $5 > /dev/null 2>&1
+	diff -q $4 $5 > /dev/null 2>&1
 	if [ $? -eq 0 ];
 	then
 		msg="PASSED"
